@@ -1,0 +1,33 @@
+# Lifestyle Impact Assessment of Fast-Food Consumption Patterns
+
+## Project Overview
+This project focuses on analysing the relationship between fast-food consumption, dietary habits, and lifestyle patterns using Python and machine learning techniques.
+
+## Objectives
+- Analyse fast-food consumption patterns.
+- Explore dietary and lifestyle-related data.
+- Perform data preprocessing and exploratory data analysis.
+- Apply machine learning classification techniques.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Machine Learning
+
+## Methodology
+1. Data collection and understanding
+2. Data preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Data visualisation
+5. Classification modelling
+6. Stacking Ensemble approach
+
+## Project Files
+This repository contains the Python application files, dataset files, trained model files, and project documentation.
+
+## Team Project
+Developed collaboratively as an academic team project.
